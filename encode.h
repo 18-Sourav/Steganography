@@ -82,6 +82,8 @@ Status encode_secret_file_data(EncodeInfo *encInfo); // copy secret file data
 /* Encode function, which does the real encoding */
 Status encode_data_to_image(const char *data, int size, FILE *fptr_src_image, FILE *fptr_stego_image); //called inside magic string ...
 
+/*Encode a integer value to lsb */
+Status encode_int_to_lsb(int data, char *image_buffer); // encode the size of the file which is an integer value
 
 /* Encode a byte into LSB of image data array */
 Status encode_byte_to_lsb(char data, char *image_buffer); // encodes each byte....buffer have the 8 bytes ...and char data have the 1 byte of data which needs to be encoded
